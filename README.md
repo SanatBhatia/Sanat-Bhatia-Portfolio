@@ -1,6 +1,6 @@
 # Sanat Bhatia — Minimal Portfolio
 
-A responsive, minimalist personal portfolio built with plain HTML, CSS and JavaScript. Dark mode is the default; the header toggle switches to light mode and remembers the selection.
+A responsive, minimalist personal portfolio built with plain HTML, CSS and JavaScript. Dark mode is the default; the header toggle switches to light mode and remembers the selection. The top navigation has separate links for Home, About, Research, Projects, Experience, Education, Skills, Certifications, and Contact.
 
 ## Files
 - `index.html` — page content
