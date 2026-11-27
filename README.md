@@ -1,23 +1,21 @@
-# Sanat Bhatia — Portfolio
+# Sanat Bhatia — Minimal Portfolio
 
-A responsive, single-page portfolio for Sanat Bhatia, built with plain HTML, CSS, and JavaScript. The visual direction uses a dark editorial canvas, acid-lime accents, oversized typography, animated CSS artwork, and responsive layouts.
+A responsive, minimalist personal portfolio built with plain HTML, CSS and JavaScript.
 
 ## Files
-- `index.html` — page structure and portfolio content
-- `styles.css` — styling, responsive layouts, and CSS animations
-- `script.js` — mobile navigation, scroll progress, reveal animations, and footer year
+- `index.html` — page content
+- `styles.css` — layout and visual styling
+- `script.js` — mobile navigation and footer year
 
 ## Preview locally
-Open `index.html` in a modern browser. For best results, use a local static server or deploy to Vercel.
+Open `index.html` in a browser.
 
 ## Deploy to Vercel
-1. Upload all four files (`index.html`, `styles.css`, `script.js`, `README.md`) to the root of a GitHub repository.
-2. Import the repository into Vercel.
-3. Choose **Other** as the framework preset.
-4. Leave Build Command and Install Command blank. Set Output Directory to `.` if Vercel asks for it.
-5. Deploy.
+1. Upload these three files to the root of your GitHub repository.
+2. Import that repository in Vercel.
+3. Select **Other** as the framework preset.
+4. Leave Build Command and Install Command empty.
+5. Set Output Directory to `.` if Vercel requests one, then deploy.
 
 ## Before publishing
-- Replace the generic GitHub and Google Scholar destinations with your actual profile URLs when available.
-- Confirm all publication metadata and results before final publication.
-- The site intentionally does not display a phone number.
+Replace the generic GitHub and Google Scholar links in `index.html` with your actual profile URLs. Review all dates, metrics and publication details before making the site public.
